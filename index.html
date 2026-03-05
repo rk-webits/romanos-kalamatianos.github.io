@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Ρωμανός Καλαματιανός-Βουρόβ</title>
+  <style>
+    :root{
+      --bg:#fff; --fg:#111; --muted:#666; --card:#f5f5f5; --line:#e6e6e6;
+      --link:#0b5fff; --max:44rem;
+      --r:14px;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{ --bg:#0b0c0f; --fg:#f2f2f2; --muted:#a6a6a6; --card:#12141a; --line:#232634; --link:#7aa2ff; }
+    }
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0; background:var(--bg); color:var(--fg);
+      font: 16px/1.55 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      letter-spacing: 0.1px;
+    }
+    a{ color:var(--link); text-decoration:none; }
+    a:hover{ text-decoration:underline; }
+    .wrap{ max-width:var(--max); margin:0 auto; padding:1.25rem 1rem 3rem; }
+    header{
+      padding: 0.5rem 0 1rem;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 1rem;
+    }
+    h1{ font-size:1.55rem; line-height:1.2; margin:0 0 0.5rem; font-weight:700; }
+    .subtitle{ color:var(--muted); margin:0; }
+
+    .meta{
+      display:flex; flex-direction:column; gap:0.35rem;
+      margin-top: 0.9rem;
+      color:var(--muted);
+      font-size:0.98rem;
+    }
+    .meta span{ display:block; }
+
+    nav{
+      position: sticky;
+      top: 0;
+      background: color-mix(in oklab, var(--bg) 92%, transparent);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+      margin: 0 -1rem 1.1rem;
+      padding: 0.6rem 1rem;
+      z-index: 10;
+    }
+    nav .row{ max-width:var(--max); margin:0 auto; display:flex; gap:0.75rem; flex-wrap:wrap; }
+    nav a{ color:var(--muted); font-size:0.95rem; }
+    nav a:hover{ color:var(--fg); text-decoration:none; }
+
+    section{ padding: 0.9rem 0 0.4rem; }
+    h2{ font-size:1.1rem; margin:0 0 0.75rem; letter-spacing:0.2px; }
+
+    .card{
+      background:var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 0.85rem 0.9rem;
+      margin: 0.6rem 0;
+    }
+    .item{ display:flex; flex-direction:column; gap:0.25rem; }
+    .item .top{ display:flex; flex-direction:column; gap:0.1rem; }
+    .title{ font-weight:650; }
+    .when{ color:var(--muted); font-size:0.95rem; }
+    .desc{ margin:0.15rem 0 0; color:var(--fg); }
+    .muted{ color:var(--muted); }
+
+    ul{ padding-left: 1.1rem; margin: 0.4rem 0 0; }
+    li{ margin: 0.25rem 0; }
+
+    details{ border:1px solid var(--line); border-radius: var(--r); overflow:hidden; }
+    summary{ list-style:none; cursor:pointer; padding:0.85rem 0.9rem; background:var(--card); }
+    summary::-webkit-details-marker{ display:none; }
+    details[open] summary{ border-bottom:1px solid var(--line); }
+    details .inner{ padding:0.85rem 0.9rem; background: color-mix(in oklab, var(--card) 75%, var(--bg)); }
+
+    footer{
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      color:var(--muted);
+      font-size:0.92rem;
+    }
+
+    /* Slightly larger type on wider screens, but still minimal */
+    @media (min-width: 560px){
+      body{ font-size: 17px; }
+      h1{ font-size: 1.75rem; }
+      h2{ font-size: 1.18rem; }
+      .meta{ flex-direction:row; flex-wrap:wrap; gap:0.75rem 1.25rem; }
+      .meta span{ display:inline; }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Πλοήγηση">
+    <div class="row">
+      <a href="#about">Στοιχεία</a>
+      <a href="#education">Εκπαίδευση</a>
+      <a href="#experience">Εμπειρία</a>
+      <a href="#contracts">Συμβάσεις έργου</a>
+      <a href="#publications">Δημοσιεύσεις</a>
+      <a href="#languages">Γλώσσες</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <header id="about">
+      <h1>Ρωμανός Καλαματιανός-Βουρόβ</h1>
+      <p class="subtitle">Postdoctoral Researcher · Senior Frontend Developer</p>
+
+      <div class="meta">
+        <span>📍 Πουλιαρά-Ποταμός 34, 49100, Κέρκυρα, Ελλάδα</span>
+        <span>☎️ <a href="tel:+306934852143">693 485 2143</a></span>
+        <span>✉️ <a href="mailto:rkalam@ionio.gr">rkalam@ionio.gr</a></span>
+        <span>🪖 Στρατιωτικές υποχρεώσεις: Εκπληρωμένες</span>
+      </div>
+    </header>
+
+    <section id="education">
+      <h2>Εκπαίδευση</h2>
+
+      <div class="card item">
+        <div class="top">
+          <div class="title">Μεταδιδακτορικός ερευνητής · Τμήμα Πληροφορικής, Ιόνιο Πανεπιστήμιο</div>
+          <div class="when">Δεκέμβριος 2025 – Σήμερα</div>
+        </div>
+        <p class="desc"><span class="muted">Θέμα:</span> Προηγμένες Τεχνολογίες, Στοχαστικά Μοντέλα και Τεχνητή Νοημοσύνη για Γεωργία Ακριβείας</p>
+      </div>
+
+      <div class="card item">
+        <div class="top">
+          <div class="title">Διδάκτωρ Πληροφορικής · Ιόνιο Πανεπιστήμιο</div>
+          <div class="when">Οκτώβριος 2014 – Δεκέμβριος 2021</div>
+        </div>
+        <p class="desc"><span class="muted">Διατριβή:</span> Ανάπτυξη στοχαστικών αλγορίθμων και μοντέλων μηχανικής μάθησης για την εξέλιξη των πληθυσμών: Εφαρμογή στο δάκο της Ελιάς</p>
+        <p class="desc"><span class="muted">Βαθμός:</span> Άριστα</p>
+      </div>
+
+      <div class="card item">
+        <div class="top">
+          <div class="title">ΜΔΕ Πληροφορικής · Ιόνιο Πανεπιστήμιο</div>
+          <div class="when">Σεπτέμβριος 2011 – Σεπτέμβριος 2014</div>
+        </div>
+        <p class="desc"><span class="muted">Κατεύθυνση:</span> Πληροφορική – Ανθρωπιστικές και Κοινωνικές Επιστήμες</p>
+        <p class="desc"><span class="muted">Διατριβή:</span> Ανάπτυξη λογισμικού για την στατιστική επεξεργασία χωροχρονικών δεδομένων στην σεισμολογία</p>
+        <p class="desc"><span class="muted">Βαθμός:</span> 9,5</p>
+      </div>
+
+      <div class="card item">
+        <div class="top">
+          <div class="title">Πτυχίο Πληροφορικής · Ιόνιο Πανεπιστήμιο</div>
+          <div class="when">Σεπτέμβριος 2006 – Σεπτέμβριος 2011</div>
+        </div>
+        <p class="desc"><span class="muted">Κατεύθυνση:</span> Πληροφορική – Ανθρωπιστικές και Κοινωνικές Επιστήμες</p>
+        <p class="desc"><span class="muted">Διατριβή:</span> Μελέτη και ανάπτυξη συστημάτων σωματιδίων για την ροή υγρών ή αερίων</p>
+        <p class="desc"><span class="muted">Βαθμός:</span> 7,92</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Επαγγελματική εμπειρία</h2>
+
+      <div class="card item">
+        <div class="top">
+          <div class="title">Senior Frontend Developer – Consultant · Eton AB</div>
+          <div class="when">Μάϊος 2021 – Σήμερα</div>
+        </div>
+      </div>
+
+      <div class="card item">
+        <div class="top">
+          <div class="title">Συν-ιδρυτής & Senior Frontend Developer · Web & IT Solutions, PC</div>
+          <div class="when">Μάϊος 2014 – Σήμερα</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contracts">
+      <h2>Απασχόληση με συμβάσεις έργου</h2>
+
+      <details>
+        <summary><span class="title">Πρόγραμμα “ΤΗΛΕΜΑΧΟΣ” · Επιτροπή Ερευνών Ι.Π.</span><div class="when">9 Φεβρουαρίου 2022 – 31 Μαρτίου 2022</div></summary>
+        <div class="inner">
+          <p class="desc">Βελτιστοποίηση και απασφαλμάτωση λογισμικού υπολογιστικής μοντελοποίησης για συμμετοχή στην ανάπτυξη καινοτόμου λογισμικού για λήψη αποφάσεων σχετικά με τη σεισμική επικινδυνότητα.</p>
+        </div>
+      </details>
+
+      <details style="margin-top:0.6rem;">
+        <summary><span class="title">Πρόγραμμα “ΤΗΛΕΜΑΧΟΣ” · Επιτροπή Ερευνών Ι.Π.</span><div class="when">1 Αυγούστου 2020 – 31 Δεκεμβρίου 2020</div></summary>
+        <div class="inner">
+          <p class="desc">Ανάπτυξη λογισμικού υπολογιστικής μοντελοποίησης και μάθησης για συμμετοχή στην ανάπτυξη καινοτόμου λογισμικού για λήψη αποφάσεων σχετικά με τη σεισμική επικινδυνότητα.</p>
+        </div>
+      </details>
+
+      <details style="margin-top:0.6rem;">
+        <summary><span class="title">“Ελαιοπαρατηρητής” · Επιτροπή Ερευνών Ι.Π.</span><div class="when">1 Οκτωβρίου 2017 – 31 Μαρτίου 2019</div></summary>
+        <div class="inner">
+          <p class="desc">Ανάπτυξη αλγορίθμου μηχανικής μάθησης για την πρόβλεψη της δακοπροσβολής · εγκατάσταση εξοπλισμού.</p>
+        </div>
+      </details>
+
+      <details style="margin-top:0.6rem;">
+        <summary><span class="title">“Ελαιοπαρατηρητής” · Επιτροπή Ερευνών Ι.Π.</span><div class="when">1 Μαϊου 2018 – 31 Δεκέμβριου 2018</div></summary>
+        <div class="inner">
+          <p class="desc">Αξιολόγηση δακοπροσβολής μέσω μηχανικής μάθησης.</p>
+        </div>
+      </details>
+
+      <details style="margin-top:0.6rem;">
+        <summary><span class="title">“Ελαιοπαρατηρητής” · Επιτροπή Ερευνών Ι.Π.</span><div class="when">6 Ιουλίου 2017 – 30 Ιουνίου 2018</div></summary>
+        <div class="inner">
+          <p class="desc">Μελέτη αρχιτεκτονικής υποσυστημάτων ελαιοπαρατηρητή.</p>
+        </div>
+      </details>
+
+      <details style="margin-top:0.6rem;">
+        <summary><span class="title">“E-Olive” · Επιτροπή Ερευνών Ι.Π.</span><div class="when">4 Μαρτίου 2016 – 31 Μαΐου 2016</div></summary>
+        <div class="inner">
+          <ul>
+            <li>Παραμετροποίηση και βελτιστοποίηση αποστολής αναφορών (στοιχείων) για κινητές ηλεκτρονικές συσκευές.</li>
+            <li>Ολοκλήρωση της υπηρεσίας εφαρμογής αποστολής αναφορών με την υπό ανάπτυξη πλατφόρμα ηλεκτρονικές συσκευές.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details style="margin-top:0.6rem;">
+        <summary><span class="title">“BIG” · Επιτροπή Ερευνών Ι.Π.</span><div class="when">01 Οκτωβρίου 2015 – 30 Νοεμβρίου 2015</div></summary>
+        <div class="inner">
+          <p class="desc">Ανάπτυξη λογισμικού για την ανάλυση δεδομένων βιοποικιλότητας.</p>
+        </div>
+      </details>
+
+      <details style="margin-top:0.6rem;">
+        <summary><span class="title">“BIG” · Επιτροπή Ερευνών Ι.Π.</span><div class="when">01 Αυγούστου 2015 – 30 Σεπτεμβρίου 2015</div></summary>
+        <div class="inner">
+          <p class="desc">Ανάπτυξη λογισμικού για την προσομοίωση δίπτερων οργανισμών.</p>
+        </div>
+      </details>
+
+      <details style="margin-top:0.6rem;">
+        <summary><span class="title">“BIG” · Επιτροπή Ερευνών Ι.Π.</span><div class="when">15 Νοεμβρίου 2014 – 31 Δεκεμβρίου 2014</div></summary>
+        <div class="inner">
+          <p class="desc">Σχεδιασμός λογισμικού για συστήματα πολλαπλής κλίμακας. Εφαρμογή σε βιότοπους.</p>
+        </div>
+      </details>
+
+      <details style="margin-top:0.6rem;">
+        <summary><span class="title">“E-Olive” · Επιτροπή Ερευνών Ι.Π.</span><div class="when">1 Οκτωβρίου 2014 – 31 Δεκεμβρίου 2014</div></summary>
+        <div class="inner">
+          <p class="desc">Υλοποίηση εφαρμογής αποστολής αναφορών (στοιχείων) για κινητές ηλεκτρονικές συσκευές.</p>
+        </div>
+      </details>
+
+      <p class="muted" style="margin-top:0.8rem;">Tip: Οι λεπτομέρειες είναι σε αναδιπλούμενες ενότητες (tap/click).</p>
+    </section>
+
+    <section id="publications">
+      <h2>Δημοσιεύσεις</h2>
+
+      <div class="card">
+        <div class="title" style="margin-bottom:0.35rem;">Σε περιοδικά</div>
+        <ol>
+          <li>Mourikis, Alvertos I., Romanos Kalamatianos, Ioannis Karydis, and Markos Avlonitis. (2021) “A Survey on the Use of the Internet of Multimedia Things for Precision Agriculture and the Agrifood Sector” <span class="muted">Engineering Proceedings</span> 9(1):32. <a href="https://doi.org/10.3390/engproc2021009032" rel="noopener" target="_blank">doi</a></li>
+          <li>Kalamatianos R., Karydis I. and Avlonitis M. (2019) “Methods for the Identification of Microclimates for Olive Fruit Fly”. <span class="muted">Agronomy</span> 9:337. <a href="https://doi.org/10.3390/agronomy9060337" rel="noopener" target="_blank">doi</a></li>
+          <li>Kalamatianos R., Karydis I., Doukakis D. and Avlonitis M. (2018) “DIRT: The Dacus Image Recognition Toolkit”. <span class="muted">Journal of Imaging</span> 4(11). <a href="https://doi.org/10.3390/jimaging4110129" rel="noopener" target="_blank">doi</a></li>
+          <li>Kalamatianos R., Avlonitis M., Bouchagier R. (2018) “Modeling the effect of olive fruit bearing percentage on Bactrocera Olea stochastic dispersion”. <span class="muted">Journal of Agricultural Informatics</span></li>
+          <li>Kalamatianos R., Kermanidis K., Karydis I. and Avlonitis M. (2018) “Treating stochasticity of olive fruit flys’ outbreaks via machine learning algorithms”. <span class="muted">Neurocomputing</span> 280:135–146. <a href="https://doi.org/10.1016/j.neucom.2017.07.071" rel="noopener" target="_blank">doi</a></li>
+          <li>Nalmpantis P., Kalamatianos R., Kordas K., Kermanidis K. (2012) “Ensemble Learning for Low Resources Prepositional Phrase Attachment”, <span class="muted">International Journal of Information Science</span> 2(2). <a href="https://doi.org/10.1109/PCI.2010.34" rel="noopener" target="_blank">doi</a></li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <div class="title" style="margin-bottom:0.35rem;">Σε συνέδρια</div>
+        <ol>
+          <li>Kalamatianos R., Karydis I., Avlonitis M., Gratsani A. (2020) Designing an e-Business Agricultural Decision Support Company: The case of Olivenia. <span class="muted">HAICTA</span></li>
+          <li>Kalamatianos R., Gavras S., Boubouras C., Kotinas D., Avlonitis M. (2020) Effective Stochastic Algorithm in Disease Prediction. In: Vlamos P. (eds) <span class="muted">GeNeDis 2018</span>, AEMB 1194.</li>
+          <li>Vlachos I., Kalamatianos R., Karydis I., Spiridonidou A., Avlonitis M. (2020) Utilization of New Technologies in the Production of Pharmaceutical Olive Oil. In: Vlamos P. (eds) <span class="muted">GeNeDis 2018</span>, AEMB 1194.</li>
+          <li>Kalamatianos R. and Avlonitis M. (2017) “Microclimates and their stochastic effect on olive fruit fly evolution: Modeling and simulation”. <span class="muted">HAICTA</span></li>
+          <li>Arvanitakis, K., Kalamatianos, R., Avlonitis, M. (2017) Self-Optimized Computational Method Calculating Robust b Values for Earthquake Catalogs Containing Small Number of Events. In: Vlamos, P. (eds) <span class="muted">GeNeDis 2016</span>, AEMB 988. <a href="https://doi.org/10.1007/978-3-319-56246-9_24" rel="noopener" target="_blank">doi</a></li>
+          <li>Kalamatianos R., Kermanidis K., Karydis I. and Avlonitis M. (2016) “Environmental impact on predicting olive fruit fly population and trap measurements”. In: <span class="muted">IFIP AIAI</span>, Springer, pp. 180–190. <a href="https://doi.org/10.1007/978-3-319-44944-9_16" rel="noopener" target="_blank">doi</a></li>
+          <li>Spiridonidou A., Avloniti I., Kalamatianos R., Avlonitis M (2016) “Linking population models with public health related control programs. The example of mosquito population expansion in Corfu using LORES”. <span class="muted">PETRA</span>. <a href="https://doi.org/10.1145/2910674.3018807" rel="noopener" target="_blank">doi</a></li>
+          <li>Kalamatianos R. and Avlonitis M. (2015) “The role of tree distribution and olive fruit bearing in olive fruit fly infestation”. <span class="muted">HAICTA</span></li>
+          <li>Kalamatianos R., Stravoravdis S. and Avlonitis M. (2015) “Complex networks and simulation strategies: an application to olive fruit fly dispersion”. <span class="muted">IISA</span>. <a href="https://doi.org/10.1109/IISA.2015.7388025" rel="noopener" target="_blank">doi</a></li>
+          <li>Nalmpantis P., Kalamatianos R., Kordas K. and Kermanidis K. (2010) “Low Resources Prepositional Phrase Attachment”. <span class="muted">PCI</span>, Τρίπολη, Ελλάδα, p. 78–82. <a href="https://doi.org/10.1109/PCI.2010.34" rel="noopener" target="_blank">doi</a></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="languages">
+      <h2>Γλώσσες</h2>
+      <div class="card">
+        <ul>
+          <li>Ελληνικά — Ιθαγενής</li>
+          <li>Αγγλικά — Certificate in Advanced English (University of Cambridge)</li>
+          <li>Γερμανικά — Zentrale Mittelstufenprüfung (Goethe Institut)</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <div>Τελευταία ενημέρωση βιογραφικού: 05 Μαρτίου 2026</div>
+      <div style="margin-top:0.35rem;">© <span id="y"></span> Ρωμανός Καλαματιανός-Βουρόβ</div>
+    </footer>
+  </main>
+
+  <script>
+    // tiny enhancement: current year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
